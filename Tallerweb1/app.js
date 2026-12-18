@@ -14,8 +14,8 @@ const inventarioLibros = [
         titulo: "De animales a dioses",
         autor: "Yuval Noah Harari",
         disponible: true
-    }
-        {
+    },
+    {
         titulo: "Introduction to Cosmology",
         autor: "Barbara Ryden",
         disponible: true
